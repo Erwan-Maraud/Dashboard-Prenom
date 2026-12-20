@@ -6,7 +6,7 @@ library(stringr)
 library(janitor)
 
 # 2. Chargement des données -----------------------------------------------
-prenom <- arrow::read_parquet("data/raw/prenoms-2024.parquet")
+prenom <- arrow::read_parquet("data/raw/prenoms-2025.parquet")
 
 code_geo_region <- read.csv("data/raw/regions-france.csv") %>% 
   janitor::clean_names() %>% 
