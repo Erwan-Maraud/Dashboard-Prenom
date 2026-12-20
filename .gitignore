@@ -1,6 +1,7 @@
 # R
 .Rhistory
 .RData
+.RDataTmp
 .Rproj.user/
 
 *.rds

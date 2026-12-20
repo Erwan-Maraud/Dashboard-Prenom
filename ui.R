@@ -31,8 +31,8 @@ ui <- page_navbar(
       inputId = "periode",
       label = "Période",
       min = 1900,
-      max = 2024,
-      value = c(2000, 2024),   
+      max = max(prenom$periode, na.rm = T),
+      value = c(2000, max(prenom$periode, na.rm = T)),   
       step = 1,
       sep = ""
     ),
@@ -104,7 +104,7 @@ ui <- page_navbar(
       nav_panel(
         title = "Naissances",
         layout_column_wrap(
-          height="100px",
+          height="150px",
           value_box(
             title = "Nombre de naissances H/F",
             value = textOutput("nb_naissance_tot"),
@@ -131,7 +131,7 @@ ui <- page_navbar(
       nav_panel(
         title = "Nombre de prénoms différents",
         layout_column_wrap(
-          height="100px",
+          height="150px",
           value_box(
             title = "Nombre de prénoms différents H/F",
             value = textOutput("nb_prenom_diff_tot"),
@@ -174,7 +174,7 @@ ui <- page_navbar(
       nav_panel(
         title = "Évolution",
         layout_column_wrap(
-          height="100px",
+          height = "150px",
           value_box(
             title = "Prénom sélectionné",
             value = textOutput("prenom_affiche"),
@@ -256,7 +256,7 @@ ui <- page_navbar(
         # Couverture
         accordion_panel(
           "Couverture et qualité des données",
-          p("Les données couvrent la période de 1900 à 2024."),
+          p("Les données couvrent la période de 1900 à 2025."),
           tags$ul(
             tags$li("L’exhaustivité n’est pas garantie avant 1946"),
             tags$li("Des erreurs de saisie peuvent subsister"),

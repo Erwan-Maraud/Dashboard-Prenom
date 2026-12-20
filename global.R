@@ -24,5 +24,3 @@ source("R/cartographie.R")
 # 4. Chargement des données -----------------------------------------------
 prenom <- readRDS("data/prenom_clean.rds")
 code_geo <- readRDS("data/ref_geo.rds")
-
-
